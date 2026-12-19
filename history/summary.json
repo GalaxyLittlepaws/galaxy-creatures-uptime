@@ -4,19 +4,20 @@
     "url": "https://galaxyscreatures.com/",
     "icon": "https://icons.duckduckgo.com/ip3/galaxyscreatures.com.ico",
     "slug": "galaxy-s-creatures-website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 538,
-    "timeDay": 485,
-    "timeWeek": 398,
-    "timeMonth": 993,
-    "timeYear": 538,
+    "time": 659,
+    "timeDay": 9880,
+    "timeWeek": 2757,
+    "timeMonth": 1547,
+    "timeYear": 659,
     "dailyMinutesDown": {
-      "2026-11-28": 0
+      "2026-11-28": 0,
+      "2026-12-19": 1
     }
   },
   {
