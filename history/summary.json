@@ -6,15 +6,15 @@
     "slug": "galaxy-s-creatures-website",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.51%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "99.93%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 656,
-    "timeDay": 6690,
-    "timeWeek": 2487,
+    "time": 654,
+    "timeDay": 385,
+    "timeWeek": 2473,
     "timeMonth": 1520,
-    "timeYear": 656,
+    "timeYear": 654,
     "dailyMinutesDown": {
       "2026-11-28": 0,
       "2026-12-19": 7
@@ -32,9 +32,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 341,
-    "timeDay": 394,
-    "timeWeek": 360,
-    "timeMonth": 316,
+    "timeDay": 324,
+    "timeWeek": 339,
+    "timeMonth": 315,
     "timeYear": 341,
     "dailyMinutesDown": {}
   }
